@@ -1,0 +1,11 @@
+content,rating,date,source
+"This app is amazing, very useful and smooth",5,2024-01-01,PlayStore
+I love the UI but sometimes it crashes,4,2024-01-02,PlayStore
+"Terrible experience, app keeps freezing",1,2024-01-03,AppStore
+Good features but needs improvement,3,2024-01-04,AppStore
+Excellent performance and great support,5,2024-01-05,PlayStore
+App crashes when I open settings,2,2024-01-06,PlayStore
+"Very slow loading, not happy",2,2024-01-07,AppStore
+Best app I have used so far,5,2024-01-08,PlayStore
+"Average experience, nothing special",3,2024-01-09,AppStore
+"Login issues, can't access account",1,2024-01-10,PlayStore
